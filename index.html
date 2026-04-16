@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shatavisha | Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(45deg, #0f0c29, #302b63, #24243e);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 900px;
+            width: 100%;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+        }
+        header { text-align: center; margin-bottom: 40px; }
+        h1 { font-size: 3rem; letter-spacing: 2px; background: linear-gradient(to right, #00d2ff, #9ad8ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .subtitle { font-size: 1.1rem; color: #aaa; margin-top: 10px; }
+        
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        h2 { font-size: 1.5rem; margin-bottom: 15px; color: #00d2ff; border-bottom: 1px solid rgba(0, 210, 255, 0.3); display: inline-block; }
+        
+        .skill-tag {
+            display: inline-block;
+            background: rgba(0, 210, 255, 0.1);
+            border: 1px solid #00d2ff;
+            padding: 5px 15px;
+            border-radius: 50px;
+            margin: 5px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+        .skill-tag:hover { background: #00d2ff; color: #000; transform: translateY(-3px); }
+
+        .project-box {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border-left: 4px solid #00d2ff;
+        }
+        .socials { margin-top: 30px; text-align: center; }
+        .socials a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; opacity: 0.7; transition: 0.3s; }
+        .socials a:hover { opacity: 1; color: #00d2ff; }
+
+        @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<div class="glass-card">
+    <header>
+        <h1>SHATAVISHA</h1>
+        <p class="subtitle">ICT Engineer • Motion Designer • Wellness Advocate</p>
+    </header>
+
+    <div class="grid">
+        <div class="section">
+            <h2>About Me</h2>
+            <p>I am a B.Tech student at GBU, blending the precision of <strong>IoT Engineering</strong> with the creativity of <strong>After Effects</strong>. I believe in holistic growth, balancing technical innovation with mindfulness as an Art of Living volunteer.</p>
+            <br>
+            <h2>Interests</h2>
+            <p>💃 Professional Dancing<br>🧘 Meditation & Volunteering<br>🎬 Technical Storytelling</p>
+        </div>
+
+        <div class="section">
+            <h2>Technical Arsenal</h2>
+            <div class="skills">
+                <span class="skill-tag">Python & C++</span>
+                <span class="skill-tag">NodeMCU / ESP8266</span>
+                <span class="skill-tag">Adobe After Effects</span>
+                <span class="skill-tag">Digital Logic Design</span>
+                <span class="skill-tag">IoT Architecture</span>
+            </div>
+            <br>
+            <h2>Key Projects</h2>
+            <div class="project-box">
+                <strong>Smart Medicine Reminder</strong>
+                <p>Automated pill dispenser using Arduino & Servo motors.</p>
+            </div>
+            <div class="project-box">
+                <strong>VFX Portfolio</strong>
+                <p>High-end motion graphics and tracking in AE.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="socials">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+</body>
+</html>
